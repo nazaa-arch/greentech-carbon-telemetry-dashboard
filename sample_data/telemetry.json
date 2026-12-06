@@ -1,0 +1,8 @@
+[
+  {"timestamp": "2026-12-01T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 120, "diesel_liter": 10, "freight_ton_km": 200, "cloud_compute_kwh": 25},
+  {"timestamp": "2026-12-02T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 125, "diesel_liter": 8, "freight_ton_km": 180, "cloud_compute_kwh": 24},
+  {"timestamp": "2026-12-03T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 118, "diesel_liter": 9, "freight_ton_km": 190, "cloud_compute_kwh": 26},
+  {"timestamp": "2026-12-04T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 122, "diesel_liter": 7, "freight_ton_km": 175, "cloud_compute_kwh": 23},
+  {"timestamp": "2026-12-05T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 121, "diesel_liter": 8, "freight_ton_km": 160, "cloud_compute_kwh": 22},
+  {"timestamp": "2026-12-06T08:00:00Z", "facility": "JKT-HQ", "grid_electricity_kwh": 340, "diesel_liter": 15, "freight_ton_km": 210, "cloud_compute_kwh": 30}
+]
