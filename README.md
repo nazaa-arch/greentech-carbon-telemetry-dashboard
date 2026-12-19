@@ -1,5 +1,7 @@
 # Green-Tech & Carbon Telemetry Dashboard
 
+[![CI](https://github.com/nazaa-arch/greentech-carbon-telemetry-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/greentech-carbon-telemetry-dashboard/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Dashboard dan mesin analitik efisiensi energi & telemetri karbon **Scope 1, 2, dan 3** berbasis **TypeScript/Next.js + Python** dengan deteksi anomali lonjakan energi (**z-score**) serta pelacakan target reduksi emisi.
 
 ## Fitur Utama / Key Features
